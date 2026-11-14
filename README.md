@@ -5,6 +5,9 @@ Not tied to any specific database, framework, or runtime beyond plain
 JS/TypeScript , if a utility needs `bun:sqlite` or another runtime-specific
 dependency, it belongs in a more specific package, not here.
 
+> Part of [Warpkit](https://warpkit.dev/?utm_source=github&utm_medium=readme), my TypeScript SaaS starter.
+> I'm open for consulting on this kind of work: [bitclaw.com/hire](https://bitclaw.com/hire?utm_source=github&utm_medium=readme).
+
 ## Install
 
 ```sh
