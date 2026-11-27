@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, test } from 'bun:test';
-import { TTLCache } from './ttl-cache';
+import { TTLCache } from './ttl-cache.js';
 
 describe('TTLCache', () => {
   let cache: TTLCache<string>;
